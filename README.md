@@ -47,22 +47,19 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img
-    height="150"
-    src="https://github-readme-stats.vercel.app/api?username=agkgmyatdev&show_icons=true&theme=github_dark&hide_border=true"
+  <img height="150"
+    src="https://github-readme-stats.vercel.app/api?username=agkgmyatdev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=34D399&text_color=E6EDF3&ring_color=10B981"
     alt="GitHub Stats"
   />&nbsp;&nbsp;
-  <img
-    height="150"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=agkgmyatdev&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
+  <img height="150"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=agkgmyatdev&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=E6EDF3&langs_count=8"
     alt="Top Languages"
   />
 </div>
 
 <div align="center">
-  <img
-    height="150"
-    src="https://streak-stats.demolab.com?user=agkgmyatdev&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=F43F5E&currStreakLabel=22D3EE"
+  <img height="150"
+    src="https://streak-stats.demolab.com/?user=agkgmyatdev&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=30363D&ring=10B981&fire=34D399&currStreakNum=34D399&currStreakLabel=10B981&sideNums=E6EDF3&sideLabels=34D399&dates=8B949E"
     alt="GitHub Streak"
   />
 </div>
